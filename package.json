@@ -1,0 +1,22 @@
+{
+  "name": "discord-member-pull",
+  "version": "v1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsc && node dist/index.js"
+  },
+  "keywords": [
+    "discord",
+    "pull",
+    "member",
+    "pull-member",
+    "typescript"
+  ],
+  "author": "https://github.com/ardaxyz",
+  "license": "ISC",
+  "description": "Discord Member Pull to Guild",
+  "dependencies": {
+    "axios": "^1.12.1",
+    "typescript": "^5.9.2"
+  }
+}

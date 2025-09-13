@@ -1,0 +1,10 @@
+{
+  "Users": [
+    {
+      "guildId": "guild-id",
+      "userId": "user-id",
+      "access_token": "access-token"
+    }
+  ],
+  "BotToken": "BOT-TOKEN"
+}
