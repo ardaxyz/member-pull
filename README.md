@@ -4,6 +4,6 @@ _Pull Your Storaged Member with Access-Token to a Guild with this Tool!_
 
 #
 
-**Discord**: `arda.xyz`<br>
-**GitHub**: `https://github.com/ardaxyz`<br>
+**Discord**: `vexsolution`<br>
+**GitHub**: `https://github.com/vexcreation`<br>
 **My Bio**: `https://e-z.bio/tr`<br>
